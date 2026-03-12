@@ -42,3 +42,4 @@ Base URL: `http://localhost:8080`
 
 ### Search by title (GET)
 `GET /courses/search/{title}`
+"# skill07" 
